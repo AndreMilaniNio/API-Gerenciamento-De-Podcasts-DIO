@@ -1,0 +1,3 @@
+# Ignorando algumas pastas
+node_modules/
+.vscode/
